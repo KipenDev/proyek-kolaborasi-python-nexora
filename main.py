@@ -24,10 +24,24 @@ def hitung_mean(data):
     return sum(angka) / len(angka)
 
 
-def hitung_median(data):
-    """Menghitung nilai tengah dari data yang sudah diurutkan."""
-    pass
 
+def hitung_median(data):
+    """Menghitung nilai tengah dari data.
+
+    Data akan diurutkan terlebih dahulu, jadi tidak harus sudah terurut.
+    """
+    if not data:
+        raise ValueError("Data tidak boleh kosong")
+
+    data_urut = sorted(data)
+    n = len(data_urut)
+    tengah = n // 2
+
+    if n % 2 == 1:
+        # Jumlah ganjil: ambil elemen tengah
+        return data_urut[tengah]
+    # Jumlah genap: rata-rata dua elemen tengah
+    return (data_urut[tengah - 1] + data_urut[tengah]) / 2
 
 
 def hitung_modus(data):
