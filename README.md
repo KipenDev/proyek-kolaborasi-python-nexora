@@ -16,7 +16,7 @@
 | No. | Nama Lengkap | NIM | Akun GitHub | Keterangan |
 |:---:|---|:---:|---|---|
 | 1 | Keyfin Agustio Suratman | 260211060057 | [GitHub](https://github.com/KipenDev) | Project Maintainer |
-| 2 | Prayeril Daniel David Mailangkay | 260211060063 | [GitHub](https://github.com/prayerilmailangkay-unsrat) | Contributor |
+| 2 | Prayeril Daniel David Mailangkay | 260211060063 | [GitHub](https://github.com/prayerilmailangkay-unsrat) | Contributor 
 | 3 | Anugerah Matthew Lumentut | 260211060123 | [GitHub](https://github.com/anugerahlumentut25-cpu) | Contributor |
 
 ### 3. Repository Utama
@@ -39,7 +39,7 @@ https://github.com/KipenDev/proyek-kolaborasi-python-nexora
 
 ### 4. Deskripsi Program
 
-Nexora merupakan program sederhana berbasis Python yang dibuat untuk melakukan perhitungan statistika dasar, khususnya ukuran pemusatan data yang meliputi Mean (rata-rata), Median (nilai tengah), dan Modus (nilai yang paling sering muncul). Program ini menggunakan sistem menu interaktif melalui terminal sehingga pengguna dapat memilih jenis perhitungan yang ingin dilakukan. Selain itu, program dilengkapi dengan validasi input untuk memastikan data yang dimasukkan berupa angka, pengurutan data secara otomatis, serta pemformatan hasil agar lebih mudah dibaca. Program ini dikembangkan menggunakan fungsi-fungsi modular untuk mempermudah pemahaman, pemeliharaan, dan pengembangan kode.
+Nexora adalah program statistika dasar berbasis Python yang dikembangkan sebagai sarana pembelajaran sekaligus alat bantu untuk menghitung ukuran pemusatan data, yaitu Mean sebagai rata-rata dari seluruh data, Median sebagai nilai tengah setelah data diurutkan, dan Modus sebagai nilai yang paling sering muncul termasuk kemungkinan lebih dari satu modus, dengan menggunakan menu interaktif di terminal yang memudahkan pengguna memilih jenis perhitungan secara berulang sampai memutuskan untuk keluar, dilengkapi validasi input agar program tidak error ketika pengguna memasukkan huruf, simbol, atau data kosong, pengurutan data otomatis dari terkecil ke terbesar, serta pemformatan hasil yang rapi dengan pembulatan dua angka desimal dan label yang jelas, dan dibangun dengan fungsi-fungsi modular yang masing-masing memiliki tugas tersendiri sehingga kode mudah dibaca, diuji, diperbaiki, dan dikembangkan lebih lanjut, misalnya dengan menambahkan varians, standar deviasi, kuartil, pembacaan data dari file CSV atau Excel, hingga visualisasi grafik, sehingga Nexora tidak hanya mempercepat perhitungan dan meminimalkan kesalahan hitung manual, tetapi juga menjadi contoh penerapan konsep dasar pemrograman Python seperti fungsi, perulangan, percabangan, penanganan error, dan pengolahan list bagi pelajar maupun mahasiswa.
 
 ### 5. Teknologi yang Digunakan
 
