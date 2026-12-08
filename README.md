@@ -1,58 +1,70 @@
-# 📊 Program Statistika Python — Nexora
+# LAPORAN TUGAS
+# PROYEK KOLABORASI PYTHON – NEXORA
 
-Program sederhana berbasis Python untuk menghitung ukuran pemusatan data, yaitu **Mean, Median, dan Modus**. Program ini dibuat menggunakan Python dengan pendekatan pemrograman modular melalui pemisahan fungsi agar kode lebih mudah dipahami dan dikembangkan.
+## HALAMAN 1 — IDENTITAS & REPOSITORI
 
-## ✨ Fitur
+### 1. Identitas Kelompok
 
-Program ini menyediakan tiga fitur utama:
+**Nama Tugas:** Proyek Kolaborasi Python – Nexora
 
-| Fitur | Deskripsi |
-|---|---|
-| **Mean** | Menghitung nilai rata-rata dari seluruh data. |
-| **Median** | Menentukan nilai tengah setelah data diurutkan. |
-| **Modus** | Menentukan nilai yang paling sering muncul. |
+**Mata Kuliah:** Pengenalan Pemrograman
 
-### Fitur Tambahan
-- Validasi input agar data yang dimasukkan harus berupa angka.
-- Mendukung input menggunakan spasi maupun koma.
-- Mengurutkan data secara otomatis.
-- Mendukung perhitungan bilangan desimal.
-- Menampilkan hasil dengan format angka yang lebih rapi.
-- Menangani kondisi ketika tidak terdapat modus.
+**Universitas:** Universitas Sam Ratulangi
 
-## 🛠️ Teknologi yang Digunakan
+### 2. Daftar Anggota Kelompok
 
-- **Python 3**
+| No. | Nama Lengkap | NIM | Akun GitHub | Keterangan |
+|:---:|---|:---:|---|---|
+| 1 | Keyfin Agustio Suratman | 260211060057 | [GitHub](https://github.com/KipenDev) | Project Maintainer |
+| 2 | Prayeril Daniel David Mailangkay | 260211060063 | [GitHub](https://github.com/prayerilmailangkay-unsrat) | Contributor |
+| 3 | Anugerah Matthew Lumentut | 260211060123 | [GitHub](https://github.com/anugerahlumentut25-cpu) | Contributor |
+
+### 3. Repository Utama
+
+**Nama Repository:** proyek-kolaborasi-python-nexora
+
+**Link Repository:**
+
+https://github.com/KipenDev/proyek-kolaborasi-python-nexora
+
+**Platform:** GitHub
+
+**Bahasa Pemrograman:** Python
+
+**Status Repository:** Public
+
+---
+
+## HALAMAN 2 — DOKUMENTASI PROGRAM
+
+### 4. Deskripsi Program
+
+Nexora merupakan program sederhana berbasis Python yang dibuat untuk melakukan perhitungan statistika dasar, khususnya ukuran pemusatan data yang meliputi Mean (rata-rata), Median (nilai tengah), dan Modus (nilai yang paling sering muncul). Program ini menggunakan sistem menu interaktif melalui terminal sehingga pengguna dapat memilih jenis perhitungan yang ingin dilakukan. Selain itu, program dilengkapi dengan validasi input untuk memastikan data yang dimasukkan berupa angka, pengurutan data secara otomatis, serta pemformatan hasil agar lebih mudah dibaca. Program ini dikembangkan menggunakan fungsi-fungsi modular untuk mempermudah pemahaman, pemeliharaan, dan pengembangan kode.
+
+### 5. Teknologi yang Digunakan
+
+- Python 3
+- Git
+- GitHub
 - Built-in Python Functions
-- Dictionary
-- List Comprehension
-- Exception Handling
 
-Tidak memerlukan library eksternal atau instalasi package tambahan.
+Program tidak memerlukan instalasi library tambahan.
 
-## 📋 Persyaratan Sistem
+### 6. Cara Menjalankan Program
 
-Sebelum menjalankan program, pastikan perangkat sudah memiliki:
+Berikut langkah-langkah untuk menjalankan program:
 
-1. Python 3 terinstal.
-2. Git (opsional, jika ingin melakukan clone repository).
-3. Terminal, Command Prompt, atau PowerShell.
+**Langkah 1 — Persiapan**
 
-Periksa instalasi Python dengan perintah:
+Pastikan Python 3 dan Git telah terinstal pada komputer.
+
+Periksa instalasi Python:
 
 ```bash
 python --version
 ```
 
-Jika menggunakan Linux atau macOS:
-
-```bash
-python3 --version
-```
-
-## 🚀 Cara Instalasi
-
-### 1. Clone Repository
+**Langkah 2 — Clone Repository**
 
 Buka terminal atau Command Prompt, kemudian jalankan:
 
@@ -60,31 +72,21 @@ Buka terminal atau Command Prompt, kemudian jalankan:
 git clone https://github.com/KipenDev/proyek-kolaborasi-python-nexora.git
 ```
 
-### 2. Masuk ke Folder Project
+**Langkah 3 — Masuk ke Folder Project**
 
 ```bash
 cd proyek-kolaborasi-python-nexora
 ```
 
-### 3. Jalankan Program
-
-**Windows:**
+**Langkah 4 — Jalankan Program**
 
 ```bash
 python main.py
 ```
 
-**Linux / macOS:**
+### 7. Menu Program
 
-```bash
-python3 main.py
-```
-
-Program akan langsung berjalan melalui terminal.
-
-## 💻 Cara Penggunaan
-
-Setelah program dijalankan, akan muncul pilihan menu:
+Setelah program dijalankan, pengguna akan melihat menu berikut:
 
 ```text
 FITUR
@@ -95,81 +97,10 @@ FITUR
 Pilih:
 ```
 
-Masukkan nomor sesuai perhitungan yang ingin dilakukan.
-
-### Contoh 1 — Menghitung Mean
-
-```text
-FITUR
-1. Hitung Mean
-2. Hitung Median
-3. Hitung Modus
-
-Pilih: 1
-Masukkan data (pisahkan dengan spasi atau koma): 10 20 30 40 50
-
-Mean   : 30
-```
-
-### Contoh 2 — Menghitung Median
-
-```text
-Pilih: 2
-Masukkan data (pisahkan dengan spasi atau koma): 10 20 30 40 50
-
-Median : 30
-```
-
-### Contoh 3 — Menghitung Modus
-
-```text
-Pilih: 3
-Masukkan data (pisahkan dengan spasi atau koma): 10 20 20 30 40
-
-Modus  : 20
-```
-
-## 📁 Struktur Repository
-
-```text
-proyek-kolaborasi-python-nexora/
-│
-├── main.py       # Program utama perhitungan statistika
-└── README.md     # Dokumentasi project
-```
-
-## 🧮 Penjelasan Fungsi
-
-Program menggunakan beberapa fungsi yang memiliki tanggung jawab masing-masing:
-
-| Fungsi | Kegunaan |
-|---|---|
-| `validasi_data()` | Memvalidasi dan mengurutkan data. |
-| `format_angka()` | Merapikan format angka hasil perhitungan. |
-| `hitung_mean()` | Menghitung nilai rata-rata. |
-| `hitung_median()` | Menghitung nilai tengah. |
-| `hitung_modus()` | Menghitung nilai yang paling sering muncul. |
-| `baca_data()` | Membaca input dari pengguna. |
-| `main()` | Menjalankan alur utama program. |
-
-## ⚠️ Penanganan Error
-
-Program memiliki validasi untuk beberapa kondisi:
-
-- Data kosong: program menampilkan pesan `Data tidak boleh kosong.`
-- Input bukan angka: program menampilkan pesan `Semua data harus berupa angka.`
-- Pilihan menu tidak tersedia: program menampilkan pesan `Pilihan tidak valid.`
-
-## 👥 Kontributor
-
-Project ini merupakan bagian dari tugas kolaborasi mata kuliah **Pengenalan Pemrograman**.
-
-**Universitas Sam Ratulangi Manado**
-
-Repository: [proyek-kolaborasi-python-nexora](https://github.com/KipenDev/proyek-kolaborasi-python-nexora)
+Pengguna dapat memilih salah satu fitur dengan memasukkan angka 1, 2, atau 3, kemudian memasukkan data yang ingin dihitung.
 
 ---
 
-<p align="center">
-  Dibuat menggunakan ❤️ dan Python.
-</p>
+**Universitas Sam Ratulangi**
+
+*Proyek Kolaborasi Python – Nexora*
