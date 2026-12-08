@@ -37,9 +37,26 @@ def hitung_median(data):
 
 
 def hitung_modus(data):
-    """Mengembalikan semua nilai yang paling sering muncul."""
-    pass
+    """Mengembalikan semua nilai yang paling sering muncul tanpa pustaka tambahan."""
+    angka = validasi_data(data)
 
+    # Menghitung frekuensi kemunculan setiap angka menggunakan dictionary biasa
+    frekuensi = {}
+    for nilai in angka:
+        if nilai in frekuensi:
+            frekuensi[nilai] += 1
+        else:
+            frekuensi[nilai] = 1
+
+    # Mencari jumlah kemunculan tertinggi
+    maks_kemunculan = max(frekuensi.values())
+
+    # Jika semua angka memiliki frekuensi kemunculan yang sama, maka tidak ada modus
+    if len(set(frekuensi.values())) == 1:
+        return []
+
+    # Mengembalikan daftar angka dengan frekuensi tertinggi (sudah terurut dari validasi_data)
+    return [nilai for nilai, jumlah in frekuensi.items() if jumlah == maks_kemunculan]
 
 def baca_data():
     """Membaca input pengguna dan mengubahnya menjadi list angka."""
